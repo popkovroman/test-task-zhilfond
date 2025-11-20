@@ -1,0 +1,23 @@
+{
+    "name": "testovoe/micro-framework",
+    "description": "Прототип PHP micro-framework",
+    "type": "project",
+    "require": {
+        "php": ">=7.4",
+      "ext-json": "*"
+    },
+    "autoload": {
+        "psr-4": {
+            "Framework\\": "src/",
+            "App\\": "app/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Tests\\": "tests/"
+        }
+    }
+}
+
+
+
